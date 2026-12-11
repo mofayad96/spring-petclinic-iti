@@ -1,3 +1,4 @@
+
 HELP.md
 pom.xml.bak
 target/
@@ -50,3 +51,11 @@ _site/
 ### JMeter ###
 jmeter.log
 *.jtl
+
+
+./Dockerfile
+./Dockerfile.2
+./.dockerignore
+./.gitpod.yml
+/target
+
